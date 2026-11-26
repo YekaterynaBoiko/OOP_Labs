@@ -19,20 +19,20 @@ namespace Lab38_40_Task5
 
             BlanksStorage blanksStorage = new BlanksStorage();
 
-            Quiz module1 = new Quiz("Модульний контроль 1", 25, 20, 40);
-            Quiz module2 = new Quiz("Модульний контроль 2", 25, 20, 40);
+            blanksStorage.AddBlank("Модульний контроль", new Quiz("Модульний контроль 1", 25, 20, 40));
+            blanksStorage.AddBlank("Звіт до лабораторної", new FileAssignment("Звіт до лабораторної 1", 5,
+                new List<string> { ".pdf", ".docx" }));
 
-            blanksStorage.AddBlank("01 Модульний контроль", module1);
-            blanksStorage.AddBlank("02 Модульний контроль", module2);
+            Quiz module1 = (Quiz)blanksStorage.GetByName("Модульний контроль");
+            Quiz module2 = (Quiz)blanksStorage.GetByName("Модульний контроль");
 
-            FileAssignment lab1 = new FileAssignment("Звіт до лабораторної 1", 5,
-                new List<string> { ".pdf", ".docx" });
+            FileAssignment lab1 = (FileAssignment)blanksStorage.GetByName("Звіт до лабораторної");
+            FileAssignment lab2 = (FileAssignment)blanksStorage.GetByName("Звіт до лабораторної");
 
-            FileAssignment lab2 = new FileAssignment("Звіт до лабораторної 2",
-                lab1.MaxPoints, lab1.AllowedExtensions);
-
-            blanksStorage.AddBlank("01 Звіт до лабораторної", lab1);
-            blanksStorage.AddBlank("02 Звіт до лабораторної", lab2);
+            module1.Title = "Модульний контроль 1";
+            module2.Title = "Модульний контроль 2";
+            lab1.Title = "Звіт до лабораторної 1";
+            lab2.Title = "Звіт до лабораторної 2";
 
             // До другої лабораторної дозволено ще й архів із кодом.
             lab2.AllowedExtensions.Add(".zip");
