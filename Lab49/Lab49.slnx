@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Lab49_Task1-5/Lab49_Task1-5.csproj" />
+  <Project Path="Lab49_Task10/Lab49_Task10.csproj" Id="c8c49a0e-c174-4f1a-be40-f863a4300cae" />
+  <Project Path="Lab49_Task11/Lab49_Task11.csproj" Id="ff93fb22-27ce-443c-b0c6-6fc5b5df3efc" />
+  <Project Path="Lab49_Task6/Lab49_Task6.csproj" Id="3dc477d3-581c-4173-9458-1124c2fefcc5" />
+  <Project Path="Lab49_Task7/Lab49_Task7.csproj" Id="c0e5caad-4bf3-421e-8c92-d68d7d193416" />
+  <Project Path="Lab49_Task8/Lab49_Task8.csproj" Id="e8230de4-85e1-4411-a2c6-02424fa1d4fa" />
+  <Project Path="Lab49_Task9/Lab49_Task9.csproj" Id="524e903e-fafa-45a9-81da-3b5855583a4f" />
+</Solution>
